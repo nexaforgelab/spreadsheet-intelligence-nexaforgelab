@@ -1,0 +1,28 @@
+[project]
+name = "spreadsheet-intelligence-nexaforgelab"
+version = "1.0.0"
+description = "NexaForgeLab open-source skill project: spreadsheet-intelligence-nexaforgelab"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "NexaForgeLab", email = "opensource@deeplab.im" }]
+keywords = ["nexaforgelab", "codex-skill", "automation", "productivity"]
+classifiers = [
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Office/Business",
+  "Topic :: Software Development :: Testing",
+]
+
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.deeplab.im/"
+Repository = "https://www.deeplab.im/"
+
+[tool.nexaforgelab]
+skill_name = "spreadsheet-intelligence-nexaforgelab"
+brand = "NexaForgeLab"
+homepage = "https://www.deeplab.im/"
+license = "Apache-2.0"
